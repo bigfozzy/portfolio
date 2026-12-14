@@ -37,7 +37,7 @@
 
 ## Ещё своё
 
-**SEO Note** — локальная система заметок и знаний: настольное приложение на Electron и чистом JavaScript, данные живут в SQLite с полнотекстовым поиском FTS4, сервер не нужен. Rich Text, HTML, Markdown и Monaco в одном окне; задачи, Kanban, напоминания, закладки, теги и свойства; шифрование заметок и локальное управление секретами; импорт и экспорт Markdown, HTML, PDF, JSON; локальный ИИ через Ollama и OpenAI-совместимый API; MCP-сервер, чтобы с хранилищем работал агент; плагины, Web Clipper, интерфейсы на четырёх языках; Android-клиент и носитель для «Авроры». Проверки в репозитории: unit, линт, headless-smoke (база, FTS, криптография, запуск) и Playwright-сценарии.
+**SEO Note** — локальная система заметок и знаний: настольное приложение на Electron и чистом JavaScript, данные живут в SQLite с полнотекстовым поиском FTS4, сервер не нужен. Rich Text, HTML, Markdown и Monaco в одном окне; задачи, Kanban, напоминания, закладки, теги и свойства; шифрование заметок и локальное управление секретами; импорт и экспорт Markdown, HTML, PDF, JSON; локальный ИИ через Ollama и OpenAI-совместимый API; MCP-сервер, чтобы с хранилищем работал агент; плагины, Web Clipper, интерфейсы на четырёх языках; Android-клиент и носитель для «Авроры». Проверки в репозитории: unit, линт, headless-smoke (база, FTS, криптография, запуск) и Playwright-сценарии. Это же приложение в 2005–2008 годах было написано на C++ MFC — [разбор переноса](cases/06-seo-note.md) с тем, что в нём оказалось неверно.
 
 **Свои сайты** — на своём же PHP-шаблоне: [bigfozzy.com](https://bigfozzy.com/) (личный), [seonote.su](https://seonote.su/) (SEO-тематика плюс свои утилиты), [carnote.su](https://carnote.su/) (авто), [remontnote.com](https://remontnote.com/) (ремонт и стройка), [карманный-гений.рф](https://карманный-гений.рф/) (справочник-помощник). Все пять открыты, снято 15.12.2026.
 
@@ -52,6 +52,7 @@
 3. [Корпоративная база знаний: RAG и рой агентов](cases/03-knowledge-base.md)
 4. [ИИ-чат к табличным данным без SQL](cases/04-ai-chat-data.md)
 5. [NER и предиктивная аналитика](cases/05-ner-predictive.md)
+6. [SEO Note: перенос приложения 2005 года без эталонной сборки](cases/06-seo-note.md)
 
 ## Резюме
 
@@ -60,15 +61,15 @@
 ## Стеки, в которых работал
 
 **Языки:** C# (WPF, WinForms, ASP.NET), C++, Python, PHP, Node.js, TypeScript, Java.
-**Стек платформы:** Selenium, CEF / CefSharp, MS Office Interop, Emgu CV (OpenCV), Tesseract, Telerik, MongoDB, MS SQL, DuckDB.
-**Инструменты:** Visual Studio, VS Code, Git, GitLab, LinqPad, DBeaver, InnoSetup, Postman.
+**Стек платформы:** Selenium, CEF / CefSharp, MS Office Interop, Emgu CV (OpenCV), Tesseract, Telerik, MongoDB, MS SQL, DuckDB, Electron, SQLite / FTS4, TipTap, Monaco.
+**Инструменты:** Visual Studio, VS Code, Git, GitLab, LinqPad, DBeaver, InnoSetup, Postman, Vite, Playwright.
 **Системы, с которыми делал интеграции:** Confluence, Jira, Bitrix24, 1С, Telegram.
 **ИИ-часть:** LLM (в том числе локально), RAG, агентные схемы; Cursor, Claude Code, Qoder, LM Studio.
 
 ### Где что применялось
 
-**C#, WPF, WinForms** — кейсы 2 и 5. **Скрипты C#, PHP, Python, Node.js** — кейс 1. **Selenium, CEF / CefSharp, MS Office Interop, Emgu CV, Tesseract, InnoSetup, GitLab CI/CD** — кейсы 1 и 2. **Confluence, Jira, Bitrix24, Telegram, Git** — кейс 3. **1С, DuckDB** — кейс 4. **MS SQL, MongoDB** — кейс 5. **LLM, RAG, агентные схемы** — кейсы 3 и 4.
+**C#, WPF, WinForms** — кейсы 2 и 5. **Скрипты C#, PHP, Python, Node.js** — кейс 1. **Selenium, CEF / CefSharp, MS Office Interop, Emgu CV, Tesseract, InnoSetup, GitLab CI/CD** — кейсы 1 и 2. **Confluence, Jira, Bitrix24, Telegram, Git** — кейс 3. **1С, DuckDB** — кейс 4. **MS SQL, MongoDB** — кейс 5. **LLM, RAG, агентные схемы** — кейсы 3 и 4. **Electron, SQLite / FTS4, TipTap, Monaco, Vite, Playwright, CFBF и Blowfish** — кейс 6.
 
-**C++** — до этих разборов: среда для тренажёров на MFC и DirectX, 1997 год. **ASP.NET, TypeScript, Java, Telerik, DBeaver, LinqPad, Postman, Visual Studio, VS Code, Cursor, Claude Code, Qoder, LM Studio** — в разборах не участвуют: это языки и среды, а не решения, которые здесь разбираются.
+**C++** — до этих разборов: среда для тренажёров на MFC и DirectX, 1997 год, и то же MFC-приложение, перенесённое в кейсе 6. **ASP.NET, Java, Telerik, DBeaver, LinqPad, Postman, Visual Studio, VS Code, Cursor, Claude Code, Qoder, LM Studio** — в разборах не участвуют: это языки и среды, а не решения, которые здесь разбираются. **TypeScript** участвует только как отменённое решение: план стека кейса 6 под React и TypeScript не построился.
 
-© 2026 Андрей Доленко. Тексты разборов написаны мной; перепечатка — со ссылкой на репозиторий. Картинки на этих страницах — экраны моего собственного продукта (первые добавлены 15.12.2026): чужих систем и чужих данных здесь нет. Происхождение каждого кадра — в [assets/ПРОИСХОЖДЕНИЕ.md](assets/ПРОИСХОЖДЕНИЕ.md).
+© 2026 Андрей Доленко. Тексты разборов написаны мной; перепечатка — со ссылкой на репозиторий. Картинки на этих страницах — экраны моих собственных продуктов (первые добавлены 15.12.2026): чужих систем и чужих данных здесь нет, кадры SEO Note сняты на демонстрационном хранилище, а не на реальных заметках. Происхождение каждого кадра — в [assets/ПРОИСХОЖДЕНИЕ.md](assets/ПРОИСХОЖДЕНИЕ.md).
