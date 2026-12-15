@@ -22,8 +22,29 @@
 - [Свои сайты](sites/own.md) — пять сайтов на своём PHP-шаблоне, пять кадров
 - [Витрины продукта](sites/storefronts.md) — Human Emulator на отдельных адресах, четыре кадра
 - [Севастополь-Гранит](sites/granite.md) — гранитные изделия, три домена, три кадра
-- [Кадры](frames.md) — семь групп, 34 файла, откуда взят каждый
+- [Кадры](frames.md) — семь групп, 37 файлов, откуда взят каждый
 - [Стеки, в которых работал](stacks.md) — языки, платформы, инструменты и где что применялось
+
+## Как это выглядит
+
+По одному кадру на раздел; остальные кадры и разбор — на страницах по ссылкам. Все они — экраны, снятые мной, происхождение каждого с размером и контрольной суммой записано в [assets/ПРОИСХОЖДЕНИЕ.md](assets/ПРОИСХОЖДЕНИЕ.md).
+
+<table>
+<tr>
+<td><a href="products/human-emulator.md"><img src="assets/human-emulator/01-studio-overview.png" alt="Среда Human Emulator: палитра блоков, редактор скрипта, встроенный браузер" width="230"></a><br><a href="products/human-emulator.md">Свой продукт: Human Emulator</a></td>
+<td><a href="cases/06-seo-note.md"><img src="assets/seo-note/05-graph.png" alt="Граф заметок и связей SEO Note" width="230"></a><br><a href="cases/06-seo-note.md">SEO Note</a></td>
+<td><a href="sites/own.md"><img src="assets/sites/own/01-bigfozzy.png" alt="Личный сайт на своём PHP-шаблоне" width="230"></a><br><a href="sites/own.md">Свои сайты</a></td>
+<td><a href="sites/storefronts.md"><img src="assets/sites/he/01-he-main.png" alt="Витрина продукта Human Emulator" width="230"></a><br><a href="sites/storefronts.md">Витрины продукта</a></td>
+</tr>
+<tr>
+<td><a href="sites/granite.md"><img src="assets/sites/granite/01-materialy.png" alt="Страница клиентского сайта гранитных изделий" width="230"></a><br><a href="sites/granite.md">Севастополь-Гранит</a></td>
+<td><a href="cases/04-ai-chat-data.md"><img src="assets/corp-data/01-chat-schema.png" alt="Обезличенный интерфейс корпоративной системы работы с данными" width="230"></a><br><a href="cases/04-ai-chat-data.md">Корпоративная система (обезличенно)</a></td>
+<td><a href="cases/03-knowledge-base.md"><img src="assets/knowledge-base/01-landing-hero.png" alt="Обезличенная открытая страница корпоративной системы знаний" width="230"></a><br><a href="cases/03-knowledge-base.md">Система знаний (обезличенно)</a></td>
+<td></td>
+</tr>
+</table>
+
+Последние два кадра — интерфейсы корпоративных систем работодателя: название и логотип срезаны полосой сверху, содержимое — тестовые данные, ни одной записи заказчика в кадрах нет.
 
 ## Кейсы
 
