@@ -12,8 +12,9 @@
 | Витрины продукта | [assets/sites/he/](assets/sites/he/) | 4 | [Витрины продукта](sites/storefronts.md) |
 | Сайты гранитного проекта | [assets/sites/granite/](assets/sites/granite/) | 3 | [Севастополь-Гранит](sites/granite.md) |
 | Окружение Astra Linux | [assets/astra/](assets/astra/) | 2 | [кейс 2](cases/02-astra-porting.md), раздел «Как это выглядит» — экраны ОС, а не перенесённой системы |
+| Игра 3D Chess | [assets/chess3d/](assets/chess3d/) | 5 | [3D Chess](products/3dchess.md), раздел «Как это выглядит» |
 
-Сорок два файла, у каждого — размер, SHA-256, стороны, что на нём видно и откуда он взят: [assets/ПРОИСХОЖДЕНИЕ.md](assets/ПРОИСХОЖДЕНИЕ.md).
+Сорок семь файлов, у каждого — размер, SHA-256, стороны, что на нём видно и откуда он взят: [assets/ПРОИСХОЖДЕНИЕ.md](assets/ПРОИСХОЖДЕНИЕ.md).
 
 ---
 
